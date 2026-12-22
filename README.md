@@ -68,14 +68,6 @@ Minecraft 工具与 AI 开发者，做 Minecraft 工具、开源社区与离线�
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=151shi23&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=151shi23&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
-    <img src="https://github-profile-trophy.vercel.app/?username=151shi23&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=151shi23&bg_color=0D1117&color=C9D1D9&title_color=FF7A45&line=FF7A45&point=FFB86C&area=true&area_color=FF7A45&border_color=30363D&radius=10&height=320&custom_title=151shi23%20%E7%9A%84%E8%B4%A1%E7%8C%AE%E5%9B%BE" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=151shi23&bg_color=FFFFFF&color=1F2328&title_color=E8590C&line=E8590C&point=D9480F&area=true&area_color=FF7A45&border_color=D0D7DE&radius=10&height=320&custom_title=151shi23%20%E7%9A%84%E8%B4%A1%E7%8C%AE%E5%9B%BE" />
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=151shi23&theme=github-compact&custom_title=151shi23%20%E7%9A%84%E8%B4%A1%E7%8C%AE%E5%9B%BE" alt="Activity Graph" />
@@ -99,7 +91,6 @@ Minecraft 工具与 AI 开发者，做 Minecraft 工具、开源社区与离线�
     由 <a href="https://github.com/kyechan99/capsule-render">capsule-render</a> ·
     <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a> ·
     <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a> ·
-    <a href="https://github.com/ryo-ma/github-profile-trophy">Profile Trophy</a> ·
     <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">Activity Graph</a> ·
     <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> ·
     <a href="https://github.com/Platane/snk">Platane/snk</a> 驱动
