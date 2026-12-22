@@ -77,11 +77,14 @@ Minecraft 工具与 AI 开发者，做 Minecraft 工具、开源社区与离线�
 ## 贡献贪吃蛇
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/151shi23/151shi23/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/151shi23/151shi23/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/151shi23/151shi23/output/github-contribution-grid-snake.svg" alt="github contribution grid snake animation" />
-  </picture>
+  <a href="https://151shi23.github.io/snake/" title="在贡献格子上玩">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/151shi23/151shi23/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/151shi23/151shi23/output/github-contribution-grid-snake.svg" />
+      <img src="https://raw.githubusercontent.com/151shi23/151shi23/output/github-contribution-grid-snake.svg" alt="github contribution grid snake animation" />
+    </picture>
+  </a>
+  <p><a href="https://151shi23.github.io/snake/">在贡献格子上玩 →</a></p>
 </div>
 
 ---
